@@ -1,8 +1,10 @@
 Welcome to the Deep-Learning-with-python- wiki!
 ## What is AI
 將由人類完成的智力任務自動化  
+<img src="https://github.com/scott0127/Deep-Learning-with-python-/blob/master/AI.PNG" width="300" height="300"/>   
 ## Machine learning定義  
 尋找更好的數據表示的搜索過程  
+<img src="https://github.com/scott0127/Deep-Learning-with-python-/blob/master/%E5%BA%A7%E6%A8%99%E8%AE%8A%E6%8F%9B.JPG" width="500" height="250"/>   
 ## Kernel function : 
 * 將數據映射到高維，使分類問題簡化。  
 * 將原始空間中的任意兩點映射為這兩點在目標空間中的距離，避免對新表示的直接運算。  
