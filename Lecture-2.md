@@ -38,4 +38,9 @@ batch dimension : 一個批次有幾筆樣本
 * image [sapmles, height, width, channels]  
 * video [samples, frames, height, width, channels]  
 
+# Timeseries data or sequence data
+![](https://github.com/scott0127/Deep-Learning-with-python-/blob/master/%E6%99%82%E9%96%93%E5%BA%8F%E5%88%97.JPG)  
+EX : 每分鐘的特徵(當前價格, 前一分鐘最高價格, 前一中最低價格)，整日的數據為(390, 3)的2D張量，250天的數據為(250, 390, 3)  
+
+#  Image data
 
