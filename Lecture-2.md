@@ -53,4 +53,8 @@ dot: 矩陣乘法
 ![](https://github.com/scott0127/Deep-Learning-with-python-/blob/master/image/dot.JPG)  
 高維張量dot規則 :   
 ![](https://github.com/scott0127/Deep-Learning-with-python-/blob/master/image/dot%E8%A6%8F%E5%89%87.JPG)  
+以此類推  
+
+# 深度學習的幾何解釋  
+將複雜的幾何變換分解為一長串的基本幾何變換，實現複雜的解開過程  
 
