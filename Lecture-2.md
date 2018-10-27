@@ -43,4 +43,8 @@ batch dimension : 一個批次有幾筆樣本
 EX : 每分鐘的特徵(當前價格, 前一分鐘最高價格, 前一中最低價格)，整日的數據為(390, 3)的2D張量，250天的數據為(250, 390, 3)  
 
 #  Image data
+![](https://github.com/scott0127/Deep-Learning-with-python-/blob/master/%E5%9C%96%E5%83%8F%E6%95%B8%E6%93%9A.JPG)  
+tensorflow格式 : (samples,  width,  height,  color_depth)  
+theano : (samples,  color_depth, width,  height)  
+
 
