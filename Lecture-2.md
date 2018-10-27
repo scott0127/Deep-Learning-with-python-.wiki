@@ -47,4 +47,8 @@ EX : 每分鐘的特徵(當前價格, 前一分鐘最高價格, 前一中最低�
 tensorflow格式 : (samples,  width,  height,  color_depth)  
 theano : (samples,  color_depth, width,  height)  
 
+# Element-wise operations & Tensor dot
+*: 逐元素相乘  
+dot: 矩陣乘法
+
 
