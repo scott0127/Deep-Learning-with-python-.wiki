@@ -49,6 +49,8 @@ theano : (samples,  color_depth, width,  height)
 
 # Element-wise operations & Tensor dot
 *: 逐元素相乘  
-dot: 矩陣乘法
-
+dot: 矩陣乘法  
+![](https://github.com/scott0127/Deep-Learning-with-python-/blob/master/image/dot.JPG)  
+高維張量dot規則 :   
+![](https://github.com/scott0127/Deep-Learning-with-python-/blob/master/image/dot%E8%A6%8F%E5%89%87.JPG)  
 
